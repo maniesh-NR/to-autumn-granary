@@ -2,7 +2,7 @@
 
 [Launch the WebGL 2 player](https://maniesh-nr.github.io/to-autumn-granary/)
 
-This single-shot review plays the granary scene at 1280 × 720 with the original Ryan narration excerpt. Select **Play shot** to watch or **Run performance test** to measure frame timing and audio-clock alignment on your machine.
+This single-shot review plays the granary scene at 1280 × 720 with the original Ryan narration excerpt. Select **Play shot** to watch or **Run performance test** to measure frame timing and audio-clock alignment on your machine. The verified MP4 is also available on the page for browsers where WebGL 2 is unavailable.
 
 - [Player source and local launch instructions](docs/README.md)
 - [Frame comparisons](evidence/visual-comparison.json) and [Codespaces playback measurements](evidence/playback.json)
@@ -11,4 +11,4 @@ This single-shot review plays the granary scene at 1280 × 720 with the original
 
 The Codespaces test passed the visual comparisons. Chromium used SwiftShader and did not sustain 24 frames per second. Real-time performance depends on the browser and GPU.
 
-GitHub Pages serves the static site from `main:/docs`. The player assets are identical to the verified project delivery.
+GitHub Pages serves the static site from `main:/docs`. The WebGL assets match the verified player delivery, and the fallback video matches the verified picture-review export.

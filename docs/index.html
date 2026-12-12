@@ -6,7 +6,9 @@
 <style>
 body { max-width: 1280px; margin: 1.5rem auto; padding: 0 1rem; background: #171613; color: #ece5d7; font: 16px system-ui; }
 h1 { font: 1.55rem Georgia, serif; }
-canvas { display:block; width:100%; height:auto; background:#211f1a; }
+canvas, video { display:block; width:100%; height:auto; background:#211f1a; }
+canvas[hidden] { display:none; }
+video { margin-top:.65rem; }
 nav { display:flex; flex-wrap:wrap; gap:.6rem; margin: 1rem 0; }
 button { background:#e2d6bd; color:#231d15; padding:.45rem .75rem; border-radius:3px; border:0; font:inherit; }
 button:disabled { opacity:.6; }
@@ -21,6 +23,10 @@ pre { white-space:pre-wrap; overflow-wrap:anywhere; }
 </nav>
 <p id="status" role="status">Loading artwork and narration…</p>
 <pre id="report"></pre>
+<details id="recorded">
+<summary>Watch the recorded shot</summary>
+<video controls playsinline preload="none" width="1280" height="720" src="assets/Granary-Layered-Prototype.mp4" aria-label="Recorded granary shot with Ryan narration"></video>
+</details>
 <script>
 "use strict";
 const canvas = document.querySelector("canvas");
@@ -29,6 +35,8 @@ const reportView = document.getElementById("report");
 const playButton = document.getElementById("play");
 const testButton = document.getElementById("test");
 const saveButton = document.getElementById("save");
+const recorded = document.getElementById("recorded");
+const recordedVideo = recorded.querySelector("video");
 const renderWidth = 1280, renderHeight = 720, sourceWidth = 1288, sourceHeight = 900;
 const fps = 24, count = 254, budget = 1000 / fps;
 const params = new URLSearchParams(location.search);
@@ -215,6 +223,9 @@ function show(report){
 async function playback(measure){
   if(session) return;
   session=true;
+  recordedVideo.pause();
+  recorded.open=false;
+  recorded.hidden=true;
   playButton.disabled=testButton.disabled=true;
   saveButton.disabled=true;
   reportView.textContent="";
@@ -322,6 +333,7 @@ async function playback(measure){
     for(const {q,fence} of pending){if(q)gl.deleteQuery(q); gl.deleteSync(fence);}
     document.removeEventListener("visibilitychange",visibility);
     session=false;
+    recorded.hidden=false;
     playButton.disabled=testButton.disabled=false;
   }
 }
@@ -357,6 +369,12 @@ async function init(){
     };
   }
 }
-init().catch(error=>{statusLine.textContent=String(error);console.error(error);});
+init().catch(error=>{
+  canvas.hidden=true;
+  recorded.open=true;
+  statusLine.textContent=gl ? "The live player could not start. Use recorded playback below." :
+    "WebGL 2 is unavailable in this browser. Use recorded playback below.";
+  console.error(error);
+});
 </script>
 </html>
