@@ -1,0 +1,52 @@
+{
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36",
+  "fps": 24,
+  "resolution": [
+    1280,
+    720
+  ],
+  "frameBudgetMs": 41.667,
+  "durationSeconds": 10.583333,
+  "finalMediaClockSeconds": 10.583333,
+  "finishReason": "audio ended",
+  "renderedFrames": 71,
+  "skippedFrames": 183,
+  "rafIntervalsOverBudget": 0,
+  "hiddenDuringPlayback": false,
+  "gpuBusyCallbacks": 509,
+  "cpuSubmissionMs": {
+    "p50": 0.1,
+    "p95": 0.2,
+    "max": 0.2
+  },
+  "submitOverBudget": 0,
+  "audioAlignmentMs": {
+    "p50": 20.765,
+    "p95": 37.592,
+    "max": 39.024
+  },
+  "previousFrameAgeAtRafMs": {
+    "p50": 236.38,
+    "p95": 305.33,
+    "max": 343.698
+  },
+  "gpuTimerAvailable": true,
+  "gpuDisjoint": false,
+  "gpuDurationMs": {
+    "p50": 134.309,
+    "p95": 150.533,
+    "max": 169.204
+  },
+  "gpuOverBudget": 71,
+  "renderReadyMs": {
+    "p50": 150,
+    "p95": 165.6,
+    "max": 183.4
+  },
+  "observedReadyPastFrameDeadline": 71,
+  "unresolvedGpuFrames": 0,
+  "measured": true,
+  "browserVersion": "160.0.8195.19",
+  "browserErrors": []
+}

@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Granary motion-painting review</title>
+<style>
+body { max-width: 1280px; margin: 1.5rem auto; padding: 0 1rem; background: #171613; color: #ece5d7; font: 16px system-ui; }
+h1 { font: 1.55rem Georgia, serif; }
+canvas { display:block; width:100%; height:auto; background:#211f1a; }
+nav { display:flex; flex-wrap:wrap; gap:.6rem; margin: 1rem 0; }
+button { background:#e2d6bd; color:#231d15; padding:.45rem .75rem; border-radius:3px; border:0; font:inherit; }
+button:disabled { opacity:.6; }
+pre { white-space:pre-wrap; overflow-wrap:anywhere; }
+</style>
+<h1>To Autumn · Granary review</h1>
+<canvas width="1280" height="720" aria-label="Live layered granary shot"></canvas>
+<nav>
+<button id="play" disabled>Play shot</button>
+<button id="test" disabled>Run performance test</button>
+<button id="save" disabled>Download test report</button>
+</nav>
+<p id="status" role="status">Loading artwork and narration…</p>
+<pre id="report"></pre>
+<script>
+"use strict";
+const canvas = document.querySelector("canvas");
+const statusLine = document.getElementById("status");
+const reportView = document.getElementById("report");
+const playButton = document.getElementById("play");
+const testButton = document.getElementById("test");
+const saveButton = document.getElementById("save");
+const renderWidth = 1280, renderHeight = 720, sourceWidth = 1288, sourceHeight = 900;
+const fps = 24, count = 254, budget = 1000 / fps;
+const params = new URLSearchParams(location.search);
+const gl = canvas.getContext("webgl2", {alpha:false, antialias:false, depth:false, stencil:false});
+const path = name => "assets/" + name;
+let session, lastReport;
+const audio = new Audio(path("Ryan-Granary-Window.wav"));
+audio.preload = "auto";
+const number = n => Math.round(n * 1000) / 1000;
+const assert = (ok, message) => { if (!ok) throw Error(message); };
+const quantile = (values, fraction) => {
+  if (!values.length) return null;
+  const sorted = [...values].sort((a,b) => a-b);
+  return number(sorted[Math.ceil(fraction * sorted.length) - 1]);
+};
+
+const vertex = `#version 300 es
+void main(){
+  vec2 corner = vec2((gl_VertexID << 1) & 2, gl_VertexID & 2);
+  gl_Position = vec4(corner * 2.0 - 1.0, 0.0, 1.0);
+}`;
+const compositeFragment = `#version 300 es
+precision highp float;
+uniform sampler2D sourceImage, filledBase, farLayer, midLayer, nearLayer;
+uniform vec2 farOffset, midOffset, nearOffset;
+uniform float progress;
+out vec4 pixel;
+vec4 sampleLayer(sampler2D tex, vec2 point, vec2 movement) {
+  vec2 samplePoint = floor((point-movement)*32.0+0.5)/32.0;
+  if (any(lessThan(samplePoint,vec2(-1.0))) ||
+      any(greaterThanEqual(samplePoint,vec2(1288.0,900.0)))) return vec4(0.0);
+  return texture(tex,(samplePoint+0.5)/vec2(1288.0,900.0));
+}
+void main(){
+  ivec2 coords = ivec2(gl_FragCoord.xy);
+  vec3 original = texelFetch(sourceImage,coords,0).rgb;
+  if (progress==0.0) { pixel=vec4(original,1.0); return; }
+  vec3 color = texelFetch(filledBase,coords,0).rgb;
+  vec4 far = sampleLayer(farLayer,vec2(coords),farOffset*progress);
+  vec4 mid = sampleLayer(midLayer,vec2(coords),midOffset*progress);
+  vec4 near = sampleLayer(nearLayer,vec2(coords),nearOffset*progress);
+  color = far.rgb + color * (1.0-far.a);
+  color = mid.rgb + color * (1.0-mid.a);
+  color = near.rgb + color * (1.0-near.a);
+  color = mix(original,color,min(1.0,progress*16.0));
+  pixel = vec4(floor(clamp(color,0.0,1.0)*255.0+0.0001)/255.0,1.0);
+}`;
+const cropFragment = `#version 300 es
+precision highp float;
+uniform sampler2D composite;
+uniform vec2 cropStart, cropSize;
+out vec4 pixel;
+vec4 cubic(float f) {
+  const float a=-0.75;
+  float t=f+1.0, s=1.0-f;
+  float x=((a*t-5.0*a)*t+8.0*a)*t-4.0*a;
+  float y=((a+2.0)*f-(a+3.0))*f*f+1.0;
+  float z=((a+2.0)*s-(a+3.0))*s*s+1.0;
+  return vec4(x,y,z,1.0-x-y-z);
+}
+void main(){
+  vec2 outputPixel=floor(vec2(gl_FragCoord.x,720.0-gl_FragCoord.y));
+  vec2 samplePoint=floor((cropStart+outputPixel*cropSize/vec2(1280.0,720.0))*32.0+0.5)/32.0;
+  vec2 base=floor(samplePoint);
+  vec4 xw=cubic(fract(samplePoint.x)), yw=cubic(fract(samplePoint.y));
+  // Pair the two positive centre weights using the GPU's linear filter.
+  // The two negative outer weights are sampled independently.
+  float xc=xw.y+xw.z, yc=yw.y+yw.z;
+  vec3 px=base.x+vec3(-1.0,xw.z/xc,2.0);
+  vec3 py=base.y+vec3(-1.0,yw.z/yc,2.0);
+  vec3 wx=vec3(xw.x,xc,xw.w), wy=vec3(yw.x,yc,yw.w);
+  vec3 rgb=vec3(0.0);
+  for(int y=0;y<3;y++){
+    for(int x=0;x<3;x++){
+      vec2 uv=(vec2(px[x],py[y])+0.5)/vec2(1288.0,900.0);
+      rgb+=texture(composite,uv).rgb*wx[x]*wy[y];
+    }
+  }
+  pixel=vec4(clamp(rgb,0.0,1.0),1.0);
+}`;
+
+function program(fragment){
+  const p = gl.createProgram();
+  const shaders = [];
+  for(const [type,code] of [[gl.VERTEX_SHADER,vertex],[gl.FRAGMENT_SHADER,fragment]]){
+    const s=gl.createShader(type);
+    gl.shaderSource(s,code);
+    gl.compileShader(s);
+    assert(gl.getShaderParameter(s,gl.COMPILE_STATUS),gl.getShaderInfoLog(s));
+    gl.attachShader(p,s);
+    shaders.push(s);
+  }
+  gl.linkProgram(p);
+  assert(gl.getProgramParameter(p,gl.LINK_STATUS),gl.getProgramInfoLog(p));
+  shaders.forEach(s=>gl.deleteShader(s));
+  return p;
+}
+function texture(unit,filter){
+  const t=gl.createTexture();
+  gl.activeTexture(gl.TEXTURE0+unit);
+  gl.bindTexture(gl.TEXTURE_2D,t);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,filter);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,filter);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+  return t;
+}
+async function upload(unit,name,premultiplied){
+  const response=await fetch(path(name));
+  assert(response.ok,name+" failed to load");
+  const bitmap=await createImageBitmap(await response.blob(),{
+    colorSpaceConversion:"none",premultiplyAlpha:premultiplied?"premultiply":"none"
+  });
+  try {
+    assert(bitmap.width===sourceWidth && bitmap.height===sourceHeight,name+" has unexpected dimensions");
+    texture(unit,premultiplied?gl.LINEAR:gl.NEAREST);
+    gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,bitmap);
+  } finally { bitmap.close(); }
+}
+
+async function setup(){
+  assert(gl,"WebGL 2 is unavailable.");
+  const response=await fetch(path("layers.json"));
+  assert(response.ok,"Missing layer definitions.");
+  const config=await response.json();
+  const artwork=["0042.png","stationary-interior-base.png",...config.layers_back_to_front.map(x=>x.name+".png")];
+  for(let i=0;i<artwork.length;i++) await upload(i,artwork[i],i>=2);
+  const pass1=program(compositeFragment),pass2=program(cropFragment);
+  const textureTarget=texture(5,gl.LINEAR);
+  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,sourceWidth,sourceHeight,0,gl.RGBA,gl.UNSIGNED_BYTE,null);
+  const target=gl.createFramebuffer();
+  gl.bindFramebuffer(gl.FRAMEBUFFER,target);
+  gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,textureTarget,0);
+  assert(gl.checkFramebufferStatus(gl.FRAMEBUFFER)===gl.FRAMEBUFFER_COMPLETE,"Framebuffer unavailable");
+  gl.disable(gl.DITHER);
+  gl.useProgram(pass1);
+  ["sourceImage","filledBase","farLayer","midLayer","nearLayer"].forEach((name,i)=>
+    gl.uniform1i(gl.getUniformLocation(pass1,name),i));
+  ["farOffset","midOffset","nearOffset"].forEach((name,i)=>
+    gl.uniform2fv(gl.getUniformLocation(pass1,name),config.layers_back_to_front[i].max_offset));
+  gl.useProgram(pass2);
+  gl.uniform1i(gl.getUniformLocation(pass2,"composite"),5);
+  const progress=gl.getUniformLocation(pass1,"progress");
+  const cropStart=gl.getUniformLocation(pass2,"cropStart");
+  const cropSize=gl.getUniformLocation(pass2,"cropSize");
+  const timer=gl.getExtension("EXT_disjoint_timer_query_webgl2");
+  const rendererInfo=gl.getExtension("WEBGL_debug_renderer_info");
+  const renderer=rendererInfo ? gl.getParameter(rendererInfo.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER);
+  const api={renderer,timer,draw(frame){
+    const t=(1-Math.cos(Math.PI*frame/(count-1)))/2;
+    gl.bindFramebuffer(gl.FRAMEBUFFER,target);
+    gl.viewport(0,0,sourceWidth,sourceHeight);
+    gl.useProgram(pass1);
+    gl.uniform1f(progress,t);
+    gl.drawArrays(gl.TRIANGLES,0,3);
+    gl.bindFramebuffer(gl.FRAMEBUFFER,null);
+    gl.viewport(0,0,renderWidth,renderHeight);
+    gl.useProgram(pass2);
+    const zoom=1+.065*t;
+    const safeW=sourceWidth*.84, safeH=sourceWidth*9/16*.84;
+    const cw=safeW/zoom, ch=safeH/zoom;
+    gl.uniform2f(cropStart,(sourceWidth-safeW)/2+(safeW-cw)*.5,
+      (sourceHeight-sourceWidth*9/16)/2+(sourceWidth*9/16-safeH)+(safeH-ch)*.55);
+    gl.uniform2f(cropSize,cw,ch);
+    gl.drawArrays(gl.TRIANGLES,0,3);
+  }};
+  api.draw(0);
+  assert(gl.getError()===gl.NO_ERROR,"WebGL setup failed");
+  return api;
+}
+
+function show(report){
+  const drift=report.audioAlignmentMs;
+  reportView.textContent=[
+    report.renderer,
+    `${report.renderedFrames}/${count} frames submitted • ${report.skippedFrames} skipped`,
+    `CPU submission p95 ${report.cpuSubmissionMs.p95 ?? "not available"} ms • ${report.submitOverBudget} over ${budget.toFixed(1)} ms`,
+    `GPU duration p95 ${report.gpuDurationMs.p95 ?? "not available"} ms • ${report.gpuOverBudget ?? "unknown"} over budget`,
+    `Frame-to-audio clock difference p95 ${drift.p95 ?? "not available"} ms • max ${drift.max ?? "not available"} ms`,
+    `Render queue to GPU completion p95 ${report.renderReadyMs.p95 ?? "not available"} ms`
+  ].join("\n");
+}
+
+async function playback(measure){
+  if(session) return;
+  session=true;
+  playButton.disabled=testButton.disabled=true;
+  saveButton.disabled=true;
+  reportView.textContent="";
+  statusLine.textContent=measure?"Measuring playback…":"Playing…";
+  const cpu=[],gpu=[],sync=[],ages=[],readyTimes=[],readyRecords=[],pending=[];
+  const timer=measure?player.timer:null;
+  let last=-1, drawn=0, skipped=0, previousCallback, disjoint=false;
+  let hidden=document.hidden;
+  let missedCallbacks=0, gpuBusyCallbacks=0;
+  let lastRendered=-1;
+  let finishReason="audio ended";
+  const visibility=()=>{hidden ||= document.hidden;};
+  document.addEventListener("visibilitychange",visibility);
+  function samples(){
+    if(timer && gl.getParameter(timer.GPU_DISJOINT_EXT)) disjoint=true;
+    while(pending.length){
+      const item=pending[0];
+      const state=gl.clientWaitSync(item.fence,0,0);
+      if(state===gl.WAIT_FAILED || state===gl.TIMEOUT_EXPIRED) break;
+      if(item.q && !gl.getQueryParameter(item.q,gl.QUERY_RESULT_AVAILABLE))break;
+      const observedClock=audio.currentTime*1000;
+      lastRendered=item.frame;
+      if(measure){
+        readyTimes.push(performance.now()-item.submitted);
+        readyRecords.push({frame:item.frame,observedMs:number(observedClock),
+          alreadyLate:observedClock>=(item.frame+1)*budget});
+      }
+      if(item.q){
+        gpu.push(gl.getQueryParameter(item.q,gl.QUERY_RESULT)/1e6);
+        gl.deleteQuery(item.q);
+      }
+      gl.deleteSync(item.fence);
+      pending.shift();
+    }
+  }
+  audio.currentTime=0;
+  try {
+    await audio.play();
+    await new Promise(resolve=>{
+      const tick=timestamp=>{
+        samples();
+        hidden ||= document.hidden;
+        if(previousCallback!==undefined && timestamp-previousCallback>budget) missedCallbacks++;
+        previousCallback=timestamp;
+        if(audio.error || gl.isContextLost()){
+          finishReason=audio.error?"audio error":"WebGL context lost";
+          resolve();
+          return;
+        }
+        if(audio.ended){resolve();return;}
+        const clock=audio.currentTime;
+        const requested=Math.min(count-1,Math.floor(clock*fps+1e-7));
+        if(lastRendered>=0) ages.push(clock*1000-lastRendered*budget);
+        if(requested!==last && pending.length) gpuBusyCallbacks++;
+        if(requested!==last && !pending.length){
+          skipped+=Math.max(0,requested-last-1);
+          const q=timer?gl.createQuery():null;
+          const before=performance.now();
+          if(q)gl.beginQuery(timer.TIME_ELAPSED_EXT,q);
+          player.draw(requested);
+          if(q)gl.endQuery(timer.TIME_ELAPSED_EXT);
+          const fence=gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE,0);
+          assert(fence,"Could not fence GPU work.");
+          gl.flush();
+          pending.push({q,fence,submitted:before,frame:requested});
+          const submitted=performance.now();
+          cpu.push(submitted-before);
+          sync.push(audio.currentTime*1000-requested*budget);
+          drawn++;
+          last=requested;
+        }
+        requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    });
+    // Allow final in-flight work to finish. Polls observe fences rather than blocking the UI.
+    const drainUntil=performance.now()+500;
+    while(pending.length && performance.now()<drainUntil){
+      samples();
+      if(pending.length)await new Promise(r=>setTimeout(r,8));
+    }
+    skipped+=count-1-last;
+    const range=values=>({p50:quantile(values,.50),p95:quantile(values,.95),max:quantile(values,1)});
+    lastReport={
+      renderer:player.renderer, userAgent:navigator.userAgent, fps,
+      resolution:[renderWidth,renderHeight],frameBudgetMs:number(budget),
+      durationSeconds:audio.duration,finalMediaClockSeconds:audio.currentTime,finishReason,
+      renderedFrames:drawn,skippedFrames:skipped,rafIntervalsOverBudget:missedCallbacks,
+      hiddenDuringPlayback:hidden,gpuBusyCallbacks,cpuSubmissionMs:range(cpu),submitOverBudget:cpu.filter(v=>v>budget).length,
+      audioAlignmentMs:range(sync),previousFrameAgeAtRafMs:range(ages),
+      gpuTimerAvailable:Boolean(timer),gpuDisjoint:disjoint,gpuDurationMs:range(disjoint?[]:gpu),
+      gpuOverBudget:timer&&!disjoint?gpu.filter(v=>v>budget).length:null,
+      renderReadyMs:range(readyTimes), observedReadyPastFrameDeadline:readyRecords.filter(r=>r.alreadyLate).length,
+      unresolvedGpuFrames:pending.length, measured:measure
+    };
+    if(measure)show(lastReport);
+    saveButton.disabled=!measure;
+    statusLine.textContent=finishReason==="audio ended"?"Playback finished.":finishReason;
+    return lastReport;
+  } catch(error){
+    statusLine.textContent=String(error);
+    throw error;
+  } finally {
+    audio.pause();
+    for(const {q,fence} of pending){if(q)gl.deleteQuery(q); gl.deleteSync(fence);}
+    document.removeEventListener("visibilitychange",visibility);
+    session=false;
+    playButton.disabled=testButton.disabled=false;
+  }
+}
+saveButton.onclick=()=>{
+  const a=document.createElement("a");
+  const url=URL.createObjectURL(new Blob([JSON.stringify(lastReport,null,2)+"\n"],{type:"application/json"}));
+  a.href=url; a.download="Granary-Hardware-Playback.json"; a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+
+let player;
+async function init(){
+  player=await setup();
+  await new Promise((resolve,reject)=>{
+    if(audio.readyState>=3){resolve();return;}
+    audio.addEventListener("canplay",resolve,{once:true});
+    audio.addEventListener("error",()=>reject(Error("Could not load Ryan narration.")),{once:true});
+    audio.load();
+  });
+  statusLine.textContent="Ready · 1280 × 720 at 24 fps";
+  playButton.disabled=testButton.disabled=false;
+  playButton.onclick=()=>playback(false).catch(console.error);
+  testButton.onclick=()=>playback(true).catch(console.error);
+  if(params.has("automation")){
+    window.granary={
+      renderer:player.renderer,
+      capture(frame){
+        assert(Number.isInteger(frame)&&frame>=0&&frame<count,"Invalid frame");
+        player.draw(frame);
+        return canvas.toDataURL("image/png");
+      },
+      test:()=>playback(true)
+    };
+  }
+}
+init().catch(error=>{statusLine.textContent=String(error);console.error(error);});
+</script>
+</html>

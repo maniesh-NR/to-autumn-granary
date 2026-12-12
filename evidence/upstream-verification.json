@@ -1,0 +1,28 @@
+{
+  "source_sha256": "c08735d021158263b0a7ad9d769d69dc82ab806a5a06cf70432bba86d4f7b0d9",
+  "reference_sha256": "e4a8da350c087895a8fcbdc9b6252db4c56f4aad48aa9cbbc5b6f39c24639fbe",
+  "narration_master_sha256": "2260f51e13fa6e033ce93d51abdc3edce226ba480d7ece12626f6d265b58f09c",
+  "start_frame": 720,
+  "end_frame_exclusive": 974,
+  "fps": 24,
+  "frames": 254,
+  "exact_duration": 10.583333333333334,
+  "audio_samples": 508000,
+  "identical_encoded_audio": true,
+  "base_changes_outside_reveal": 0,
+  "reveal_pixels": 13307,
+  "files": {
+    "Granary-Layered-Prototype.mp4": {
+      "width": 1280,
+      "height": 720,
+      "frames": 254,
+      "sha256": "ef6e74be5c277c10439629e13d6f2cbdc4cf61f11966be2bb13b4d95a75d1cad"
+    },
+    "Granary-Side-by-Side.mp4": {
+      "width": 2560,
+      "height": 720,
+      "frames": 254,
+      "sha256": "451191f29d34f28988c305d504d0b255900c15fa1d7177e608ffb04b80a3703b"
+    }
+  }
+}
