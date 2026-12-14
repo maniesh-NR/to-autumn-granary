@@ -1,0 +1,61 @@
+{
+  "auto": {
+    "mode": "auto",
+    "refreshHz": 60,
+    "targetFps": 60,
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "software": true,
+    "softwareKnown": true,
+    "captures": 22,
+    "draws": 71,
+    "active": false,
+    "webglAvailable": true,
+    "decodedFrames": 5,
+    "droppedDecodedFrames": 0,
+    "unavailable": false,
+    "pictureDelaySeconds": 0
+  },
+  "manual240": {
+    "mode": "240",
+    "refreshHz": 60,
+    "targetFps": 60,
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "software": true,
+    "softwareKnown": true,
+    "captures": 26,
+    "draws": 77,
+    "active": true,
+    "webglAvailable": true,
+    "decodedFrames": 9,
+    "droppedDecodedFrames": 0,
+    "unavailable": false,
+    "pictureDelaySeconds": 0.041666666666666664
+  },
+  "manual30FramesObserved": 21,
+  "manual30IntervalMilliseconds": 700,
+  "audioDelaySeconds": 0.0416666679084301,
+  "gpu": [
+    {
+      "vendorString": "Google Inc. (Google)",
+      "deviceString": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)"
+    }
+  ],
+  "driver": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+  "featureStatus": {
+    "2d_canvas": "enabled",
+    "direct_rendering_display_compositor": "disabled_off_ok",
+    "gpu_compositing": "enabled",
+    "multiple_raster_threads": "enabled_on",
+    "opengl": "enabled_on",
+    "rasterization": "enabled",
+    "skia_graphite": "disabled_off",
+    "trees_in_viz": "disabled_off",
+    "video_decode": "disabled_software",
+    "video_encode": "disabled_software",
+    "vulkan": "disabled_off",
+    "webgl": "enabled",
+    "webgpu": "unavailable_software",
+    "webgpu_on_vk_via_gl_interop": "disabled_off",
+    "webnn": "disabled_off"
+  }
+}

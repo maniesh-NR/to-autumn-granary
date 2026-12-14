@@ -1,0 +1,14 @@
+{
+  "browser": "158.0.8127.0",
+  "range206": true,
+  "independentLevel": true,
+  "keyboardSeek": true,
+  "pauseResume": true,
+  "captions": true,
+  "mute": true,
+  "fullscreenEnterExit": true,
+  "filmChange": true,
+  "reset": true,
+  "testedSyncDifferenceMs": 29,
+  "browserErrors": []
+}

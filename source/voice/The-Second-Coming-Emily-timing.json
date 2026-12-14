@@ -1,0 +1,973 @@
+{
+  "title": "The Second Coming",
+  "voice": "en-IE-EmilyNeural",
+  "edge_tts_version": "7.4.2",
+  "sample_rate": 48000,
+  "duration_ms": 70114,
+  "phrases": [
+    {
+      "stanza": 1,
+      "first_line": 1,
+      "last_line": 2,
+      "rate_percent": -9,
+      "pitch_hz": -3,
+      "pause_after_ms": 330,
+      "display_text": "Turning and turning in the widening gyre\nThe falcon cannot hear the falconer;",
+      "spoken_text": "Turning and turning in the widening gyre The falcon cannot hear the falconer;",
+      "word_boundaries": [
+        {
+          "offset": 1000000,
+          "duration": 5082500,
+          "text": "Turning"
+        },
+        {
+          "offset": 6082500,
+          "duration": 1098750,
+          "text": "and"
+        },
+        {
+          "offset": 7181250,
+          "duration": 4670410,
+          "text": "turning"
+        },
+        {
+          "offset": 11851660,
+          "duration": 961660,
+          "text": "in"
+        },
+        {
+          "offset": 12813330,
+          "duration": 686660,
+          "text": "the"
+        },
+        {
+          "offset": 13500000,
+          "duration": 6043750,
+          "text": "widening"
+        },
+        {
+          "offset": 19543750,
+          "duration": 3983330,
+          "text": "gyre"
+        },
+        {
+          "offset": 23527500,
+          "duration": 961660,
+          "text": "The"
+        },
+        {
+          "offset": 24489160,
+          "duration": 4807500,
+          "text": "falcon"
+        },
+        {
+          "offset": 29296660,
+          "duration": 5769160,
+          "text": "cannot"
+        },
+        {
+          "offset": 35065830,
+          "duration": 2060410,
+          "text": "hear"
+        },
+        {
+          "offset": 37126250,
+          "duration": 961660,
+          "text": "the"
+        },
+        {
+          "offset": 38087910,
+          "duration": 7280410,
+          "text": "falconer"
+        }
+      ],
+      "trim_start_ms": 225,
+      "trimmed_duration_ms": 4336,
+      "start_ms": 280,
+      "end_ms": 4616
+    },
+    {
+      "stanza": 1,
+      "first_line": 3,
+      "last_line": 3,
+      "rate_percent": -12,
+      "pitch_hz": -4,
+      "pause_after_ms": 490,
+      "display_text": "Things fall apart; the centre cannot hold;",
+      "spoken_text": "Things fall apart; the centre cannot hold;",
+      "word_boundaries": [
+        {
+          "offset": 1000000,
+          "duration": 4403330,
+          "text": "Things"
+        },
+        {
+          "offset": 5403330,
+          "duration": 3125000,
+          "text": "fall"
+        },
+        {
+          "offset": 8528330,
+          "duration": 7386250,
+          "text": "apart"
+        },
+        {
+          "offset": 19181660,
+          "duration": 994160,
+          "text": "the"
+        },
+        {
+          "offset": 20176250,
+          "duration": 5397500,
+          "text": "centre"
+        },
+        {
+          "offset": 25573750,
+          "duration": 5397910,
+          "text": "cannot"
+        },
+        {
+          "offset": 30971660,
+          "duration": 7244160,
+          "text": "hold"
+        }
+      ],
+      "trim_start_ms": 236,
+      "trimmed_duration_ms": 3623,
+      "start_ms": 4946,
+      "end_ms": 8569
+    },
+    {
+      "stanza": 1,
+      "first_line": 4,
+      "last_line": 6,
+      "rate_percent": -8,
+      "pitch_hz": -4,
+      "pause_after_ms": 450,
+      "display_text": "Mere anarchy is loosed upon the world,\nThe blood-dimmed tide is loosed, and everywhere\nThe ceremony of innocence is drowned;",
+      "spoken_text": "Mere anarchy is loosed upon the world, The blood-dimmed tide is loosed, and everywhere The ceremony of innocence is drowned;",
+      "word_boundaries": [
+        {
+          "offset": 1000000,
+          "duration": 4619580,
+          "text": "Mere"
+        },
+        {
+          "offset": 5619580,
+          "duration": 6521660,
+          "text": "anarchy"
+        },
+        {
+          "offset": 12141250,
+          "duration": 1630410,
+          "text": "is"
+        },
+        {
+          "offset": 13771660,
+          "duration": 3532500,
+          "text": "loosed"
+        },
+        {
+          "offset": 17304160,
+          "duration": 2853330,
+          "text": "upon"
+        },
+        {
+          "offset": 20157500,
+          "duration": 679160,
+          "text": "the"
+        },
+        {
+          "offset": 20837080,
+          "duration": 6250000,
+          "text": "world"
+        },
+        {
+          "offset": 30076250,
+          "duration": 950830,
+          "text": "The"
+        },
+        {
+          "offset": 31027080,
+          "duration": 7472910,
+          "text": "blood-dimmed"
+        },
+        {
+          "offset": 38500000,
+          "duration": 3804160,
+          "text": "tide"
+        },
+        {
+          "offset": 42304160,
+          "duration": 1630410,
+          "text": "is"
+        },
+        {
+          "offset": 43934580,
+          "duration": 5842500,
+          "text": "loosed"
+        },
+        {
+          "offset": 52766250,
+          "duration": 2309580,
+          "text": "and"
+        },
+        {
+          "offset": 55076250,
+          "duration": 5977910,
+          "text": "everywhere"
+        },
+        {
+          "offset": 61054160,
+          "duration": 1087080,
+          "text": "The"
+        },
+        {
+          "offset": 62141250,
+          "duration": 6385830,
+          "text": "ceremony"
+        },
+        {
+          "offset": 68527080,
+          "duration": 815410,
+          "text": "of"
+        },
+        {
+          "offset": 69342500,
+          "duration": 5706250,
+          "text": "innocence"
+        },
+        {
+          "offset": 75048750,
+          "duration": 2173750,
+          "text": "is"
+        },
+        {
+          "offset": 77222910,
+          "duration": 6521660,
+          "text": "drowned"
+        }
+      ],
+      "trim_start_ms": 233,
+      "trimmed_duration_ms": 8193,
+      "start_ms": 9059,
+      "end_ms": 17252
+    },
+    {
+      "stanza": 1,
+      "first_line": 7,
+      "last_line": 8,
+      "rate_percent": -10,
+      "pitch_hz": -4,
+      "pause_after_ms": 1350,
+      "display_text": "The best lack all conviction, while the worst\nAre full of passionate intensity.",
+      "spoken_text": "The best lack all conviction, while the worst Are full of passionate intensity.",
+      "word_boundaries": [
+        {
+          "offset": 1000000,
+          "duration": 1666660,
+          "text": "The"
+        },
+        {
+          "offset": 2666660,
+          "duration": 4305410,
+          "text": "best"
+        },
+        {
+          "offset": 6972080,
+          "duration": 3055410,
+          "text": "lack"
+        },
+        {
+          "offset": 10027910,
+          "duration": 2500000,
+          "text": "all"
+        },
+        {
+          "offset": 12527910,
+          "duration": 8888750,
+          "text": "conviction"
+        },
+        {
+          "offset": 23638750,
+          "duration": 1944580,
+          "text": "while"
+        },
+        {
+          "offset": 25583330,
+          "duration": 1111250,
+          "text": "the"
+        },
+        {
+          "offset": 26694580,
+          "duration": 4583330,
+          "text": "worst"
+        },
+        {
+          "offset": 31277910,
+          "duration": 1110830,
+          "text": "Are"
+        },
+        {
+          "offset": 32388750,
+          "duration": 4583330,
+          "text": "full"
+        },
+        {
+          "offset": 36972080,
+          "duration": 1111250,
+          "text": "of"
+        },
+        {
+          "offset": 38083330,
+          "duration": 6388750,
+          "text": "passionate"
+        },
+        {
+          "offset": 44472080,
+          "duration": 8888750,
+          "text": "intensity"
+        }
+      ],
+      "trim_start_ms": 233,
+      "trimmed_duration_ms": 5119,
+      "start_ms": 17702,
+      "end_ms": 22821
+    },
+    {
+      "stanza": 2,
+      "first_line": 9,
+      "last_line": 10,
+      "rate_percent": -12,
+      "pitch_hz": -3,
+      "pause_after_ms": 560,
+      "display_text": "Surely some revelation is at hand;\nSurely the Second Coming is at hand.",
+      "spoken_text": "Surely some revelation is at hand; Surely the Second Coming is at hand.",
+      "word_boundaries": [
+        {
+          "offset": 1000000,
+          "duration": 6534160,
+          "text": "Surely"
+        },
+        {
+          "offset": 7534160,
+          "duration": 3835000,
+          "text": "some"
+        },
+        {
+          "offset": 11369160,
+          "duration": 6960410,
+          "text": "revelation"
+        },
+        {
+          "offset": 18329580,
+          "duration": 2130830,
+          "text": "is"
+        },
+        {
+          "offset": 20460410,
+          "duration": 994160,
+          "text": "at"
+        },
+        {
+          "offset": 21454580,
+          "duration": 6534160,
+          "text": "hand"
+        },
+        {
+          "offset": 31113750,
+          "duration": 5255410,
+          "text": "Surely"
+        },
+        {
+          "offset": 36369160,
+          "duration": 994160,
+          "text": "the"
+        },
+        {
+          "offset": 37363750,
+          "duration": 4687500,
+          "text": "Second"
+        },
+        {
+          "offset": 42051250,
+          "duration": 4403330,
+          "text": "Coming"
+        },
+        {
+          "offset": 46454580,
+          "duration": 1988750,
+          "text": "is"
+        },
+        {
+          "offset": 48443330,
+          "duration": 994160,
+          "text": "at"
+        },
+        {
+          "offset": 49437500,
+          "duration": 6534160,
+          "text": "hand"
+        }
+      ],
+      "trim_start_ms": 228,
+      "trimmed_duration_ms": 5426,
+      "start_ms": 24171,
+      "end_ms": 29597
+    },
+    {
+      "stanza": 2,
+      "first_line": 11,
+      "last_line": 13,
+      "rate_percent": -8,
+      "pitch_hz": -2,
+      "pause_after_ms": 470,
+      "display_text": "The Second Coming! Hardly are those words out\nWhen a vast image out of Spiritus Mundi\nTroubles my sight: somewhere in sands of the desert",
+      "spoken_text": "The Second Coming! Hardly are those words out When a vast image out of Spiritus Mundi Troubles my sight: somewhere in sands of the desert",
+      "word_boundaries": [
+        {
+          "offset": 1010830,
+          "duration": 1358750,
+          "text": "The"
+        },
+        {
+          "offset": 2369580,
+          "duration": 5570830,
+          "text": "Second"
+        },
+        {
+          "offset": 7940410,
+          "duration": 5978330,
+          "text": "Coming"
+        },
+        {
+          "offset": 23190410,
+          "duration": 6250000,
+          "text": "Hardly"
+        },
+        {
+          "offset": 29440410,
+          "duration": 1358330,
+          "text": "are"
+        },
+        {
+          "offset": 30798750,
+          "duration": 3532500,
+          "text": "those"
+        },
+        {
+          "offset": 34331660,
+          "duration": 4075830,
+          "text": "words"
+        },
+        {
+          "offset": 38407500,
+          "duration": 3260830,
+          "text": "out"
+        },
+        {
+          "offset": 41668330,
+          "duration": 1902080,
+          "text": "When"
+        },
+        {
+          "offset": 43570830,
+          "duration": 407500,
+          "text": "a"
+        },
+        {
+          "offset": 43978330,
+          "duration": 4891250,
+          "text": "vast"
+        },
+        {
+          "offset": 48869580,
+          "duration": 3668330,
+          "text": "image"
+        },
+        {
+          "offset": 52537910,
+          "duration": 2445830,
+          "text": "out"
+        },
+        {
+          "offset": 54983750,
+          "duration": 815000,
+          "text": "of"
+        },
+        {
+          "offset": 55798750,
+          "duration": 6250000,
+          "text": "Spiritus"
+        },
+        {
+          "offset": 62048750,
+          "duration": 3396660,
+          "text": "Mundi"
+        },
+        {
+          "offset": 65445830,
+          "duration": 5162910,
+          "text": "Troubles"
+        },
+        {
+          "offset": 70608750,
+          "duration": 1358750,
+          "text": "my"
+        },
+        {
+          "offset": 71967500,
+          "duration": 6114160,
+          "text": "sight"
+        },
+        {
+          "offset": 81070830,
+          "duration": 6250000,
+          "text": "somewhere"
+        },
+        {
+          "offset": 87320830,
+          "duration": 1358330,
+          "text": "in"
+        },
+        {
+          "offset": 88679160,
+          "duration": 5298750,
+          "text": "sands"
+        },
+        {
+          "offset": 93978330,
+          "duration": 679160,
+          "text": "of"
+        },
+        {
+          "offset": 94657500,
+          "duration": 1087080,
+          "text": "the"
+        },
+        {
+          "offset": 95744580,
+          "duration": 6250000,
+          "text": "desert"
+        }
+      ],
+      "trim_start_ms": 205,
+      "trimmed_duration_ms": 10024,
+      "start_ms": 30157,
+      "end_ms": 40182
+    },
+    {
+      "stanza": 2,
+      "first_line": 14,
+      "last_line": 17,
+      "rate_percent": -14,
+      "pitch_hz": -5,
+      "pause_after_ms": 630,
+      "display_text": "A shape with lion body and the head of a man,\nA gaze blank and pitiless as the sun,\nIs moving its slow thighs, while all about it\nReel shadows of the indignant desert birds.",
+      "spoken_text": "A shape with lion body and the head of a man, A gaze blank and pitiless as the sun, Is moving its slow thighs, while all about it Reel shadows of the indignant desert birds.",
+      "word_boundaries": [
+        {
+          "offset": 1000000,
+          "duration": 1162910,
+          "text": "A"
+        },
+        {
+          "offset": 2162910,
+          "duration": 4505830,
+          "text": "shape"
+        },
+        {
+          "offset": 6668750,
+          "duration": 1744160,
+          "text": "with"
+        },
+        {
+          "offset": 8412910,
+          "duration": 4360410,
+          "text": "lion"
+        },
+        {
+          "offset": 12773330,
+          "duration": 5087080,
+          "text": "body"
+        },
+        {
+          "offset": 17860410,
+          "duration": 1308330,
+          "text": "and"
+        },
+        {
+          "offset": 19168750,
+          "duration": 581250,
+          "text": "the"
+        },
+        {
+          "offset": 19750000,
+          "duration": 2035000,
+          "text": "head"
+        },
+        {
+          "offset": 21785000,
+          "duration": 1017500,
+          "text": "of"
+        },
+        {
+          "offset": 22802500,
+          "duration": 581250,
+          "text": "a"
+        },
+        {
+          "offset": 23383750,
+          "duration": 5959160,
+          "text": "man"
+        },
+        {
+          "offset": 31523330,
+          "duration": 1453330,
+          "text": "A"
+        },
+        {
+          "offset": 32976660,
+          "duration": 4069580,
+          "text": "gaze"
+        },
+        {
+          "offset": 37046660,
+          "duration": 4069580,
+          "text": "blank"
+        },
+        {
+          "offset": 41116250,
+          "duration": 1453330,
+          "text": "and"
+        },
+        {
+          "offset": 42569580,
+          "duration": 5959160,
+          "text": "pitiless"
+        },
+        {
+          "offset": 48529160,
+          "duration": 1598750,
+          "text": "as"
+        },
+        {
+          "offset": 50127910,
+          "duration": 872080,
+          "text": "the"
+        },
+        {
+          "offset": 51000000,
+          "duration": 6104580,
+          "text": "sun"
+        },
+        {
+          "offset": 59430410,
+          "duration": 2180000,
+          "text": "Is"
+        },
+        {
+          "offset": 61610410,
+          "duration": 4505830,
+          "text": "moving"
+        },
+        {
+          "offset": 66116250,
+          "duration": 1744160,
+          "text": "its"
+        },
+        {
+          "offset": 67860410,
+          "duration": 3342910,
+          "text": "slow"
+        },
+        {
+          "offset": 71203330,
+          "duration": 7848750,
+          "text": "thighs"
+        },
+        {
+          "offset": 82250000,
+          "duration": 2761660,
+          "text": "while"
+        },
+        {
+          "offset": 85011660,
+          "duration": 3052080,
+          "text": "all"
+        },
+        {
+          "offset": 88063750,
+          "duration": 3197500,
+          "text": "about"
+        },
+        {
+          "offset": 91261660,
+          "duration": 1889580,
+          "text": "it"
+        },
+        {
+          "offset": 93151250,
+          "duration": 3197500,
+          "text": "Reel"
+        },
+        {
+          "offset": 96348750,
+          "duration": 6686250,
+          "text": "shadows"
+        },
+        {
+          "offset": 103035000,
+          "duration": 872080,
+          "text": "of"
+        },
+        {
+          "offset": 103907080,
+          "duration": 1598750,
+          "text": "the"
+        },
+        {
+          "offset": 105505830,
+          "duration": 6540830,
+          "text": "indignant"
+        },
+        {
+          "offset": 112046660,
+          "duration": 4069580,
+          "text": "desert"
+        },
+        {
+          "offset": 116116250,
+          "duration": 7848750,
+          "text": "birds"
+        }
+      ],
+      "trim_start_ms": 237,
+      "trimmed_duration_ms": 12220,
+      "start_ms": 40652,
+      "end_ms": 52872
+    },
+    {
+      "stanza": 2,
+      "first_line": 18,
+      "last_line": 20,
+      "rate_percent": -12,
+      "pitch_hz": -5,
+      "pause_after_ms": 430,
+      "display_text": "The darkness drops again; but now I know\nThat twenty centuries of stony sleep\nWere vexed to nightmare by a rocking cradle,",
+      "spoken_text": "The darkness drops again; but now I know That twenty centuries of stony sleep Were vexed to nightmare by a rocking cradle,",
+      "word_boundaries": [
+        {
+          "offset": 1000000,
+          "duration": 1420410,
+          "text": "The"
+        },
+        {
+          "offset": 2420410,
+          "duration": 6392080,
+          "text": "darkness"
+        },
+        {
+          "offset": 8812500,
+          "duration": 3693330,
+          "text": "drops"
+        },
+        {
+          "offset": 12505830,
+          "duration": 6250000,
+          "text": "again"
+        },
+        {
+          "offset": 22022910,
+          "duration": 1562500,
+          "text": "but"
+        },
+        {
+          "offset": 23585410,
+          "duration": 3125000,
+          "text": "now"
+        },
+        {
+          "offset": 26710410,
+          "duration": 1846250,
+          "text": "I"
+        },
+        {
+          "offset": 28556660,
+          "duration": 3409160,
+          "text": "know"
+        },
+        {
+          "offset": 31965830,
+          "duration": 1420410,
+          "text": "That"
+        },
+        {
+          "offset": 33386250,
+          "duration": 3409160,
+          "text": "twenty"
+        },
+        {
+          "offset": 36795410,
+          "duration": 6818330,
+          "text": "centuries"
+        },
+        {
+          "offset": 43613750,
+          "duration": 710000,
+          "text": "of"
+        },
+        {
+          "offset": 44323750,
+          "duration": 4829580,
+          "text": "stony"
+        },
+        {
+          "offset": 49153330,
+          "duration": 4545410,
+          "text": "sleep"
+        },
+        {
+          "offset": 53698750,
+          "duration": 1562500,
+          "text": "Were"
+        },
+        {
+          "offset": 55261250,
+          "duration": 5113750,
+          "text": "vexed"
+        },
+        {
+          "offset": 60375000,
+          "duration": 1278330,
+          "text": "to"
+        },
+        {
+          "offset": 61653330,
+          "duration": 6392080,
+          "text": "nightmare"
+        },
+        {
+          "offset": 68045410,
+          "duration": 2272910,
+          "text": "by"
+        },
+        {
+          "offset": 70318330,
+          "duration": 425830,
+          "text": "a"
+        },
+        {
+          "offset": 70744160,
+          "duration": 4687500,
+          "text": "rocking"
+        },
+        {
+          "offset": 75431660,
+          "duration": 6392080,
+          "text": "cradle"
+        }
+      ],
+      "trim_start_ms": 233,
+      "trimmed_duration_ms": 7956,
+      "start_ms": 53502,
+      "end_ms": 61458
+    },
+    {
+      "stanza": 2,
+      "first_line": 21,
+      "last_line": 22,
+      "rate_percent": -18,
+      "pitch_hz": -6,
+      "pause_after_ms": 1500,
+      "display_text": "And what rough beast, its hour come round at last,\nSlouches towards Bethlehem to be born?",
+      "spoken_text": "And what rough beast, its hour come round at last, Slouches towards Bethlehem to be born?",
+      "word_boundaries": [
+        {
+          "offset": 1000000,
+          "duration": 3201250,
+          "text": "And"
+        },
+        {
+          "offset": 4201250,
+          "duration": 3810830,
+          "text": "what"
+        },
+        {
+          "offset": 8012080,
+          "duration": 3810830,
+          "text": "rough"
+        },
+        {
+          "offset": 11823330,
+          "duration": 7012080,
+          "text": "beast"
+        },
+        {
+          "offset": 21579160,
+          "duration": 1981660,
+          "text": "its"
+        },
+        {
+          "offset": 23560830,
+          "duration": 1524580,
+          "text": "hour"
+        },
+        {
+          "offset": 25085410,
+          "duration": 3353750,
+          "text": "come"
+        },
+        {
+          "offset": 28439160,
+          "duration": 3505830,
+          "text": "round"
+        },
+        {
+          "offset": 31945000,
+          "duration": 1067080,
+          "text": "at"
+        },
+        {
+          "offset": 33012080,
+          "duration": 7164580,
+          "text": "last"
+        },
+        {
+          "offset": 43530410,
+          "duration": 6707500,
+          "text": "Slouches"
+        },
+        {
+          "offset": 50237910,
+          "duration": 4725410,
+          "text": "towards"
+        },
+        {
+          "offset": 54963330,
+          "duration": 6555000,
+          "text": "Bethlehem"
+        },
+        {
+          "offset": 61518330,
+          "duration": 914580,
+          "text": "to"
+        },
+        {
+          "offset": 62432910,
+          "duration": 1372080,
+          "text": "be"
+        },
+        {
+          "offset": 63805000,
+          "duration": 5792500,
+          "text": "born"
+        }
+      ],
+      "trim_start_ms": 255,
+      "trimmed_duration_ms": 6726,
+      "start_ms": 61888,
+      "end_ms": 68614
+    }
+  ]
+}

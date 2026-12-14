@@ -12,3 +12,14 @@ This single-shot review plays the granary scene at 1280 × 720 with the original
 The Codespaces test passed the visual comparisons. Chromium used SwiftShader and did not sustain 24 frames per second. Real-time performance depends on the browser and GPU.
 
 GitHub Pages serves the static site from `main:/docs`. The WebGL assets match the verified player delivery, and the fallback video matches the verified picture-review export.
+
+## Both poems
+
+[Open the Keats and Yeats player](https://maniesh-nr.github.io/to-autumn-granary/poems/) for the two finished motion paintings, Foley controls, captions, fullscreen, frame stepping and high-refresh playback.
+
+- [Player instructions](docs/poems/README.md)
+- [Narration review](evidence/Narration-Review.md)
+- [Source scripts and timing data](source/)
+- [Delivery archives and checksums](archives/)
+
+Large delivery archives are stored as numbered parts to fit GitHub's file size limit. Concatenate the parts in filename order and verify the reconstructed ZIP using its adjacent SHA-256 file.

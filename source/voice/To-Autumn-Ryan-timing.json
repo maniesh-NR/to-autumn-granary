@@ -1,0 +1,1503 @@
+{
+  "title": "To Autumn",
+  "voice": "en-GB-RyanNeural",
+  "edge_tts_version": "7.4.2",
+  "sample_rate": 48000,
+  "duration_ms": 94076,
+  "phrases": [
+    {
+      "stanza": 1,
+      "first_line": 1,
+      "last_line": 2,
+      "rate_percent": -10,
+      "pitch_hz": 0,
+      "pause_after_ms": 380,
+      "display_text": "Season of mists and mellow fruitfulness,\nClose bosom-friend of the maturing sun;",
+      "spoken_text": "Season of mists and mellow fruitfulness, Close bosom-friend of the maturing sun;",
+      "word_boundaries": [
+        {
+          "offset": 1000000,
+          "duration": 4583330,
+          "text": "Season"
+        },
+        {
+          "offset": 5722080,
+          "duration": 1111250,
+          "text": "of"
+        },
+        {
+          "offset": 6972080,
+          "duration": 4583330,
+          "text": "mists"
+        },
+        {
+          "offset": 11694580,
+          "duration": 1388750,
+          "text": "and"
+        },
+        {
+          "offset": 13222080,
+          "duration": 3194580,
+          "text": "mellow"
+        },
+        {
+          "offset": 16555410,
+          "duration": 8611250,
+          "text": "fruitfulness"
+        },
+        {
+          "offset": 27388750,
+          "duration": 3333330,
+          "text": "Close"
+        },
+        {
+          "offset": 30861250,
+          "duration": 6388750,
+          "text": "bosom-friend"
+        },
+        {
+          "offset": 37388750,
+          "duration": 694580,
+          "text": "of"
+        },
+        {
+          "offset": 38222080,
+          "duration": 833330,
+          "text": "the"
+        },
+        {
+          "offset": 39194580,
+          "duration": 5972080,
+          "text": "maturing"
+        },
+        {
+          "offset": 45305410,
+          "duration": 4722080,
+          "text": "sun"
+        }
+      ],
+      "trim_start_ms": 208,
+      "trimmed_duration_ms": 4855,
+      "start_ms": 280,
+      "end_ms": 5135
+    },
+    {
+      "stanza": 1,
+      "first_line": 3,
+      "last_line": 4,
+      "rate_percent": -8,
+      "pitch_hz": 0,
+      "pause_after_ms": 240,
+      "display_text": "Conspiring with him how to load and bless\nWith fruit the vines that round the thatch-eves run;",
+      "spoken_text": "Conspiring with him how to load and bless With fruit the vines that round the thatch-eaves run;",
+      "word_boundaries": [
+        {
+          "offset": 1000000,
+          "duration": 7608750,
+          "text": "Conspiring"
+        },
+        {
+          "offset": 8744580,
+          "duration": 1358750,
+          "text": "with"
+        },
+        {
+          "offset": 10239160,
+          "duration": 1630410,
+          "text": "him"
+        },
+        {
+          "offset": 12005410,
+          "duration": 1902080,
+          "text": "how"
+        },
+        {
+          "offset": 14043330,
+          "duration": 1494580,
+          "text": "to"
+        },
+        {
+          "offset": 15673750,
+          "duration": 3396660,
+          "text": "load"
+        },
+        {
+          "offset": 19206660,
+          "duration": 1222910,
+          "text": "and"
+        },
+        {
+          "offset": 20565410,
+          "duration": 3396660,
+          "text": "bless"
+        },
+        {
+          "offset": 24097910,
+          "duration": 1630410,
+          "text": "With"
+        },
+        {
+          "offset": 25864160,
+          "duration": 2717500,
+          "text": "fruit"
+        },
+        {
+          "offset": 28717500,
+          "duration": 815410,
+          "text": "the"
+        },
+        {
+          "offset": 29668330,
+          "duration": 4347910,
+          "text": "vines"
+        },
+        {
+          "offset": 34152080,
+          "duration": 2037910,
+          "text": "that"
+        },
+        {
+          "offset": 36326250,
+          "duration": 2717500,
+          "text": "round"
+        },
+        {
+          "offset": 39179160,
+          "duration": 815410,
+          "text": "the"
+        },
+        {
+          "offset": 40130410,
+          "duration": 6385830,
+          "text": "thatch-eaves"
+        },
+        {
+          "offset": 46652080,
+          "duration": 4619580,
+          "text": "run"
+        }
+      ],
+      "trim_start_ms": 198,
+      "trimmed_duration_ms": 5010,
+      "start_ms": 5515,
+      "end_ms": 10524
+    },
+    {
+      "stanza": 1,
+      "first_line": 5,
+      "last_line": 6,
+      "rate_percent": -8,
+      "pitch_hz": 0,
+      "pause_after_ms": 230,
+      "display_text": "To bend with apples the moss'd cottage-trees,\nAnd fill all fruit with ripeness to the core;",
+      "spoken_text": "To bend with apples the mossed cottage-trees, And fill all fruit with ripeness to the core;",
+      "word_boundaries": [
+        {
+          "offset": 1000000,
+          "duration": 1630410,
+          "text": "To"
+        },
+        {
+          "offset": 2766250,
+          "duration": 2853330,
+          "text": "bend"
+        },
+        {
+          "offset": 5755410,
+          "duration": 1358750,
+          "text": "with"
+        },
+        {
+          "offset": 7250000,
+          "duration": 3396660,
+          "text": "apples"
+        },
+        {
+          "offset": 10782500,
+          "duration": 815410,
+          "text": "the"
+        },
+        {
+          "offset": 11733750,
+          "duration": 2989160,
+          "text": "mossed"
+        },
+        {
+          "offset": 14858750,
+          "duration": 7880410,
+          "text": "cottage-trees"
+        },
+        {
+          "offset": 25048750,
+          "duration": 1494580,
+          "text": "And"
+        },
+        {
+          "offset": 26679160,
+          "duration": 2717500,
+          "text": "fill"
+        },
+        {
+          "offset": 29532500,
+          "duration": 2037910,
+          "text": "all"
+        },
+        {
+          "offset": 31706660,
+          "duration": 3125000,
+          "text": "fruit"
+        },
+        {
+          "offset": 34967500,
+          "duration": 1358750,
+          "text": "with"
+        },
+        {
+          "offset": 36462080,
+          "duration": 4891250,
+          "text": "ripeness"
+        },
+        {
+          "offset": 41489160,
+          "duration": 951250,
+          "text": "to"
+        },
+        {
+          "offset": 42576250,
+          "duration": 951250,
+          "text": "the"
+        },
+        {
+          "offset": 43662910,
+          "duration": 5027080,
+          "text": "core"
+        }
+      ],
+      "trim_start_ms": 223,
+      "trimmed_duration_ms": 4714,
+      "start_ms": 10764,
+      "end_ms": 15478
+    },
+    {
+      "stanza": 1,
+      "first_line": 7,
+      "last_line": 11,
+      "rate_percent": -8,
+      "pitch_hz": 0,
+      "pause_after_ms": 1200,
+      "display_text": "To swell the gourd, and plump the hazel shells\nWith a sweet kernel; to set budding more,\nAnd still more, later flowers for the bees,\nUntil they think warm days will never cease,\nFor Summer has o'er-brimm'd their clammy cells.",
+      "spoken_text": "To swell the gourd, and plump the hazel shells With a sweet kernel; to set budding more, And still more, later flowers for the bees, Until they think warm days will never cease, For Summer has o'er-brimmed their clammy cells.",
+      "word_boundaries": [
+        {
+          "offset": 1000000,
+          "duration": 1494580,
+          "text": "To"
+        },
+        {
+          "offset": 2630410,
+          "duration": 3260830,
+          "text": "swell"
+        },
+        {
+          "offset": 6027080,
+          "duration": 1087080,
+          "text": "the"
+        },
+        {
+          "offset": 7250000,
+          "duration": 3804160,
+          "text": "gourd"
+        },
+        {
+          "offset": 13228330,
+          "duration": 1222910,
+          "text": "and"
+        },
+        {
+          "offset": 14587080,
+          "duration": 2989160,
+          "text": "plump"
+        },
+        {
+          "offset": 17712080,
+          "duration": 679160,
+          "text": "the"
+        },
+        {
+          "offset": 18527080,
+          "duration": 3940410,
+          "text": "hazel"
+        },
+        {
+          "offset": 22603330,
+          "duration": 4076250,
+          "text": "shells"
+        },
+        {
+          "offset": 26815410,
+          "duration": 1358750,
+          "text": "With"
+        },
+        {
+          "offset": 28309580,
+          "duration": 543330,
+          "text": "a"
+        },
+        {
+          "offset": 28989160,
+          "duration": 3668330,
+          "text": "sweet"
+        },
+        {
+          "offset": 32793330,
+          "duration": 4619580,
+          "text": "kernel"
+        },
+        {
+          "offset": 39587080,
+          "duration": 951250,
+          "text": "to"
+        },
+        {
+          "offset": 40673750,
+          "duration": 2717500,
+          "text": "set"
+        },
+        {
+          "offset": 43527080,
+          "duration": 3532500,
+          "text": "budding"
+        },
+        {
+          "offset": 47195830,
+          "duration": 3804160,
+          "text": "more"
+        },
+        {
+          "offset": 53853330,
+          "duration": 1494580,
+          "text": "And"
+        },
+        {
+          "offset": 55483750,
+          "duration": 3260830,
+          "text": "still"
+        },
+        {
+          "offset": 58880410,
+          "duration": 2989160,
+          "text": "more"
+        },
+        {
+          "offset": 64315410,
+          "duration": 2717500,
+          "text": "later"
+        },
+        {
+          "offset": 67168330,
+          "duration": 4212080,
+          "text": "flowers"
+        },
+        {
+          "offset": 71516250,
+          "duration": 951250,
+          "text": "for"
+        },
+        {
+          "offset": 72603330,
+          "duration": 1087080,
+          "text": "the"
+        },
+        {
+          "offset": 73826250,
+          "duration": 4891250,
+          "text": "bees"
+        },
+        {
+          "offset": 80619580,
+          "duration": 2445830,
+          "text": "Until"
+        },
+        {
+          "offset": 83201250,
+          "duration": 1494580,
+          "text": "they"
+        },
+        {
+          "offset": 84831660,
+          "duration": 2717500,
+          "text": "think"
+        },
+        {
+          "offset": 87684580,
+          "duration": 3125000,
+          "text": "warm"
+        },
+        {
+          "offset": 90945830,
+          "duration": 3668330,
+          "text": "days"
+        },
+        {
+          "offset": 94750000,
+          "duration": 1766250,
+          "text": "will"
+        },
+        {
+          "offset": 96652080,
+          "duration": 2581660,
+          "text": "never"
+        },
+        {
+          "offset": 99369580,
+          "duration": 4619580,
+          "text": "cease"
+        },
+        {
+          "offset": 106434580,
+          "duration": 1222910,
+          "text": "For"
+        },
+        {
+          "offset": 107793330,
+          "duration": 3532500,
+          "text": "Summer"
+        },
+        {
+          "offset": 111462080,
+          "duration": 2173750,
+          "text": "has"
+        },
+        {
+          "offset": 113771660,
+          "duration": 5978330,
+          "text": "o'er-brimmed"
+        },
+        {
+          "offset": 119885830,
+          "duration": 1222910,
+          "text": "their"
+        },
+        {
+          "offset": 121244580,
+          "duration": 4076250,
+          "text": "clammy"
+        },
+        {
+          "offset": 125456660,
+          "duration": 6385830,
+          "text": "cells"
+        }
+      ],
+      "trim_start_ms": 152,
+      "trimmed_duration_ms": 13093,
+      "start_ms": 15708,
+      "end_ms": 28801
+    },
+    {
+      "stanza": 2,
+      "first_line": 12,
+      "last_line": 12,
+      "rate_percent": -13,
+      "pitch_hz": -2,
+      "pause_after_ms": 410,
+      "display_text": "Who hath not seen thee oft amid thy store?",
+      "spoken_text": "Who hath not seen thee oft amid thy store?",
+      "word_boundaries": [
+        {
+          "offset": 1000000,
+          "duration": 2586250,
+          "text": "Who"
+        },
+        {
+          "offset": 3730000,
+          "duration": 1149580,
+          "text": "hath"
+        },
+        {
+          "offset": 5022910,
+          "duration": 2155000,
+          "text": "not"
+        },
+        {
+          "offset": 7321660,
+          "duration": 2730000,
+          "text": "seen"
+        },
+        {
+          "offset": 10195410,
+          "duration": 1149580,
+          "text": "thee"
+        },
+        {
+          "offset": 11488330,
+          "duration": 2586250,
+          "text": "oft"
+        },
+        {
+          "offset": 14218330,
+          "duration": 2442500,
+          "text": "amid"
+        },
+        {
+          "offset": 16804580,
+          "duration": 1436660,
+          "text": "thy"
+        },
+        {
+          "offset": 18385000,
+          "duration": 5603330,
+          "text": "store"
+        }
+      ],
+      "trim_start_ms": 241,
+      "trimmed_duration_ms": 2262,
+      "start_ms": 30001,
+      "end_ms": 32263
+    },
+    {
+      "stanza": 2,
+      "first_line": 13,
+      "last_line": 15,
+      "rate_percent": -12,
+      "pitch_hz": -2,
+      "pause_after_ms": 290,
+      "display_text": "Sometimes whoever seeks abroad may find\nThee sitting careless on a granary floor,\nThy hair soft-lifted by the winnowing wind;",
+      "spoken_text": "Sometimes whoever seeks abroad may find Thee sitting careless on a granary floor, Thy hair soft-lifted by the winnowing wind;",
+      "word_boundaries": [
+        {
+          "offset": 1000000,
+          "duration": 6960410,
+          "text": "Sometimes"
+        },
+        {
+          "offset": 8102080,
+          "duration": 3551250,
+          "text": "whoever"
+        },
+        {
+          "offset": 11795410,
+          "duration": 3551250,
+          "text": "seeks"
+        },
+        {
+          "offset": 15488750,
+          "duration": 4261250,
+          "text": "abroad"
+        },
+        {
+          "offset": 19892080,
+          "duration": 2414580,
+          "text": "may"
+        },
+        {
+          "offset": 22448750,
+          "duration": 3693330,
+          "text": "find"
+        },
+        {
+          "offset": 26284160,
+          "duration": 994160,
+          "text": "Thee"
+        },
+        {
+          "offset": 27420410,
+          "duration": 3693330,
+          "text": "sitting"
+        },
+        {
+          "offset": 31255830,
+          "duration": 5113750,
+          "text": "careless"
+        },
+        {
+          "offset": 36511250,
+          "duration": 994160,
+          "text": "on"
+        },
+        {
+          "offset": 37647910,
+          "duration": 568330,
+          "text": "a"
+        },
+        {
+          "offset": 38357910,
+          "duration": 4403330,
+          "text": "granary"
+        },
+        {
+          "offset": 42903330,
+          "duration": 4971660,
+          "text": "floor"
+        },
+        {
+          "offset": 51568330,
+          "duration": 1136250,
+          "text": "Thy"
+        },
+        {
+          "offset": 52846660,
+          "duration": 3267080,
+          "text": "hair"
+        },
+        {
+          "offset": 56255830,
+          "duration": 7954580,
+          "text": "soft-lifted"
+        },
+        {
+          "offset": 64352080,
+          "duration": 1420410,
+          "text": "by"
+        },
+        {
+          "offset": 65914580,
+          "duration": 1136250,
+          "text": "the"
+        },
+        {
+          "offset": 67193330,
+          "duration": 5397910,
+          "text": "winnowing"
+        },
+        {
+          "offset": 72732910,
+          "duration": 4687500,
+          "text": "wind"
+        }
+      ],
+      "trim_start_ms": 210,
+      "trimmed_duration_ms": 7600,
+      "start_ms": 32673,
+      "end_ms": 40273
+    },
+    {
+      "stanza": 2,
+      "first_line": 16,
+      "last_line": 18,
+      "rate_percent": -13,
+      "pitch_hz": -2,
+      "pause_after_ms": 370,
+      "display_text": "Or on a half-reap'd furrow sound asleep,\nDrows'd with the fume of poppies, while thy hook\nSpares the next swath and all its twined flowers:",
+      "spoken_text": "Or on a half-reaped furrow sound asleep, Drowsed with the fume of poppies, while thy hook Spares the next swath and all its twined flowers:",
+      "word_boundaries": [
+        {
+          "offset": 1000000,
+          "duration": 2730000,
+          "text": "Or"
+        },
+        {
+          "offset": 3873750,
+          "duration": 1436660,
+          "text": "on"
+        },
+        {
+          "offset": 5454160,
+          "duration": 430830,
+          "text": "a"
+        },
+        {
+          "offset": 6028750,
+          "duration": 6465410,
+          "text": "half-reaped"
+        },
+        {
+          "offset": 12637910,
+          "duration": 3448330,
+          "text": "furrow"
+        },
+        {
+          "offset": 16230000,
+          "duration": 3735830,
+          "text": "sound"
+        },
+        {
+          "offset": 20109160,
+          "duration": 5028750,
+          "text": "asleep"
+        },
+        {
+          "offset": 27149580,
+          "duration": 4597500,
+          "text": "Drowsed"
+        },
+        {
+          "offset": 31890830,
+          "duration": 1436660,
+          "text": "with"
+        },
+        {
+          "offset": 33471250,
+          "duration": 862080,
+          "text": "the"
+        },
+        {
+          "offset": 34477080,
+          "duration": 3160830,
+          "text": "fume"
+        },
+        {
+          "offset": 37781660,
+          "duration": 1005830,
+          "text": "of"
+        },
+        {
+          "offset": 38930830,
+          "duration": 6178330,
+          "text": "poppies"
+        },
+        {
+          "offset": 46977080,
+          "duration": 2442500,
+          "text": "while"
+        },
+        {
+          "offset": 49563330,
+          "duration": 1436660,
+          "text": "thy"
+        },
+        {
+          "offset": 51143750,
+          "duration": 2586250,
+          "text": "hook"
+        },
+        {
+          "offset": 53873750,
+          "duration": 4022910,
+          "text": "Spares"
+        },
+        {
+          "offset": 58040410,
+          "duration": 1005830,
+          "text": "the"
+        },
+        {
+          "offset": 59189580,
+          "duration": 3160830,
+          "text": "next"
+        },
+        {
+          "offset": 62494160,
+          "duration": 4166660,
+          "text": "swath"
+        },
+        {
+          "offset": 66804580,
+          "duration": 1436660,
+          "text": "and"
+        },
+        {
+          "offset": 68385000,
+          "duration": 2011660,
+          "text": "all"
+        },
+        {
+          "offset": 70540410,
+          "duration": 1580410,
+          "text": "its"
+        },
+        {
+          "offset": 72264160,
+          "duration": 4454160,
+          "text": "twined"
+        },
+        {
+          "offset": 76862080,
+          "duration": 6609160,
+          "text": "flowers"
+        }
+      ],
+      "trim_start_ms": 231,
+      "trimmed_duration_ms": 8180,
+      "start_ms": 40563,
+      "end_ms": 48743
+    },
+    {
+      "stanza": 2,
+      "first_line": 19,
+      "last_line": 20,
+      "rate_percent": -12,
+      "pitch_hz": -2,
+      "pause_after_ms": 290,
+      "display_text": "And sometimes like a gleaner thou dost keep\nSteady thy laden head across a brook;",
+      "spoken_text": "And sometimes like a gleaner thou dost keep Steady thy laden head across a brook;",
+      "word_boundaries": [
+        {
+          "offset": 1000000,
+          "duration": 2130830,
+          "text": "And"
+        },
+        {
+          "offset": 3272910,
+          "duration": 6250000,
+          "text": "sometimes"
+        },
+        {
+          "offset": 9664580,
+          "duration": 1846660,
+          "text": "like"
+        },
+        {
+          "offset": 11653330,
+          "duration": 852080,
+          "text": "a"
+        },
+        {
+          "offset": 12647910,
+          "duration": 4119160,
+          "text": "gleaner"
+        },
+        {
+          "offset": 16909160,
+          "duration": 1704580,
+          "text": "thou"
+        },
+        {
+          "offset": 18755830,
+          "duration": 2698750,
+          "text": "dost"
+        },
+        {
+          "offset": 21596660,
+          "duration": 2272910,
+          "text": "keep"
+        },
+        {
+          "offset": 24011250,
+          "duration": 3693330,
+          "text": "Steady"
+        },
+        {
+          "offset": 27846660,
+          "duration": 1562500,
+          "text": "thy"
+        },
+        {
+          "offset": 29551250,
+          "duration": 4403330,
+          "text": "laden"
+        },
+        {
+          "offset": 34096660,
+          "duration": 1846660,
+          "text": "head"
+        },
+        {
+          "offset": 36085410,
+          "duration": 3693330,
+          "text": "across"
+        },
+        {
+          "offset": 39920410,
+          "duration": 710410,
+          "text": "a"
+        },
+        {
+          "offset": 40772910,
+          "duration": 4545410,
+          "text": "brook"
+        }
+      ],
+      "trim_start_ms": 220,
+      "trimmed_duration_ms": 4386,
+      "start_ms": 49113,
+      "end_ms": 53499
+    },
+    {
+      "stanza": 2,
+      "first_line": 21,
+      "last_line": 22,
+      "rate_percent": -15,
+      "pitch_hz": -2,
+      "pause_after_ms": 1250,
+      "display_text": "Or by a cyder-press, with patient look,\nThou watchest the last oozings hours by hours.",
+      "spoken_text": "Or by a cider-press, with patient look, Thou watchest the last oozings hours by hours.",
+      "word_boundaries": [
+        {
+          "offset": 1000000,
+          "duration": 2058750,
+          "text": "Or"
+        },
+        {
+          "offset": 3205830,
+          "duration": 2941250,
+          "text": "by"
+        },
+        {
+          "offset": 6294160,
+          "duration": 882500,
+          "text": "a"
+        },
+        {
+          "offset": 7323330,
+          "duration": 8676660,
+          "text": "cider-press"
+        },
+        {
+          "offset": 17323330,
+          "duration": 1470410,
+          "text": "with"
+        },
+        {
+          "offset": 18941250,
+          "duration": 4264580,
+          "text": "patient"
+        },
+        {
+          "offset": 23352910,
+          "duration": 2647080,
+          "text": "look"
+        },
+        {
+          "offset": 28794160,
+          "duration": 1470410,
+          "text": "Thou"
+        },
+        {
+          "offset": 30411660,
+          "duration": 4558750,
+          "text": "watchest"
+        },
+        {
+          "offset": 35117500,
+          "duration": 882500,
+          "text": "the"
+        },
+        {
+          "offset": 36147080,
+          "duration": 3823330,
+          "text": "last"
+        },
+        {
+          "offset": 40117500,
+          "duration": 4705830,
+          "text": "oozings"
+        },
+        {
+          "offset": 44970410,
+          "duration": 3529580,
+          "text": "hours"
+        },
+        {
+          "offset": 48647080,
+          "duration": 2647080,
+          "text": "by"
+        },
+        {
+          "offset": 51441250,
+          "duration": 5735410,
+          "text": "hours"
+        }
+      ],
+      "trim_start_ms": 234,
+      "trimmed_duration_ms": 5571,
+      "start_ms": 53789,
+      "end_ms": 59360
+    },
+    {
+      "stanza": 3,
+      "first_line": 23,
+      "last_line": 24,
+      "rate_percent": -13,
+      "pitch_hz": -1,
+      "pause_after_ms": 300,
+      "display_text": "Where are the songs of Spring? Ay, where are they?\nThink not of them, thou hast thy music too,—",
+      "spoken_text": "Where are the songs of Spring? Ay, where are they? Think not of them, thou hast thy music too,—",
+      "word_boundaries": [
+        {
+          "offset": 1000000,
+          "duration": 2442500,
+          "text": "Where"
+        },
+        {
+          "offset": 3586250,
+          "duration": 1149580,
+          "text": "are"
+        },
+        {
+          "offset": 4879160,
+          "duration": 1149580,
+          "text": "the"
+        },
+        {
+          "offset": 6172500,
+          "duration": 3879160,
+          "text": "songs"
+        },
+        {
+          "offset": 10195410,
+          "duration": 1005830,
+          "text": "of"
+        },
+        {
+          "offset": 11345000,
+          "duration": 6034580,
+          "text": "Spring"
+        },
+        {
+          "offset": 27367910,
+          "duration": 3592080,
+          "text": "Ay"
+        },
+        {
+          "offset": 34839160,
+          "duration": 1867910,
+          "text": "where"
+        },
+        {
+          "offset": 36850410,
+          "duration": 1580410,
+          "text": "are"
+        },
+        {
+          "offset": 38574580,
+          "duration": 5028750,
+          "text": "they"
+        },
+        {
+          "offset": 53517080,
+          "duration": 3304580,
+          "text": "Think"
+        },
+        {
+          "offset": 56965410,
+          "duration": 2298750,
+          "text": "not"
+        },
+        {
+          "offset": 59407910,
+          "duration": 862080,
+          "text": "of"
+        },
+        {
+          "offset": 60413750,
+          "duration": 2155000,
+          "text": "them"
+        },
+        {
+          "offset": 64580410,
+          "duration": 2011660,
+          "text": "thou"
+        },
+        {
+          "offset": 66735830,
+          "duration": 1867910,
+          "text": "hast"
+        },
+        {
+          "offset": 68747080,
+          "duration": 1436660,
+          "text": "thy"
+        },
+        {
+          "offset": 70327500,
+          "duration": 4885000,
+          "text": "music"
+        },
+        {
+          "offset": 75356250,
+          "duration": 4310410,
+          "text": "too"
+        }
+      ],
+      "trim_start_ms": 240,
+      "trimmed_duration_ms": 7810,
+      "start_ms": 60610,
+      "end_ms": 68421
+    },
+    {
+      "stanza": 3,
+      "first_line": 25,
+      "last_line": 26,
+      "rate_percent": -11,
+      "pitch_hz": -1,
+      "pause_after_ms": 300,
+      "display_text": "While barred clouds bloom the soft-dying day,\nAnd touch the stubble-plains with rosy hue;",
+      "spoken_text": "While barred clouds bloom the soft-dying day, And touch the stubble-plains with rosy hue;",
+      "word_boundaries": [
+        {
+          "offset": 1000000,
+          "duration": 3792080,
+          "text": "While"
+        },
+        {
+          "offset": 4932500,
+          "duration": 3511250,
+          "text": "barred"
+        },
+        {
+          "offset": 8584160,
+          "duration": 4072910,
+          "text": "clouds"
+        },
+        {
+          "offset": 12797910,
+          "duration": 3651660,
+          "text": "bloom"
+        },
+        {
+          "offset": 16590000,
+          "duration": 842500,
+          "text": "the"
+        },
+        {
+          "offset": 17572910,
+          "duration": 6741660,
+          "text": "soft-dying"
+        },
+        {
+          "offset": 24455000,
+          "duration": 3370830,
+          "text": "day"
+        },
+        {
+          "offset": 30072910,
+          "duration": 1264160,
+          "text": "And"
+        },
+        {
+          "offset": 31477500,
+          "duration": 3090000,
+          "text": "touch"
+        },
+        {
+          "offset": 34707910,
+          "duration": 983330,
+          "text": "the"
+        },
+        {
+          "offset": 35831660,
+          "duration": 7724580,
+          "text": "stubble-plains"
+        },
+        {
+          "offset": 43696660,
+          "duration": 1685410,
+          "text": "with"
+        },
+        {
+          "offset": 45522500,
+          "duration": 3932500,
+          "text": "rosy"
+        },
+        {
+          "offset": 49595410,
+          "duration": 5617910,
+          "text": "hue"
+        }
+      ],
+      "trim_start_ms": 223,
+      "trimmed_duration_ms": 5360,
+      "start_ms": 68721,
+      "end_ms": 74081
+    },
+    {
+      "stanza": 3,
+      "first_line": 27,
+      "last_line": 29,
+      "rate_percent": -12,
+      "pitch_hz": -1,
+      "pause_after_ms": 360,
+      "display_text": "Then in a wailful choir the small gnats mourn\nAmong the river sallows, borne aloft\nOr sinking as the light wind lives or dies;",
+      "spoken_text": "Then in a wailful choir the small gnats mourn Among the river sallows, borne aloft Or sinking as the light wind lives or dies;",
+      "word_boundaries": [
+        {
+          "offset": 1000000,
+          "duration": 2698750,
+          "text": "Then"
+        },
+        {
+          "offset": 3840830,
+          "duration": 1136250,
+          "text": "in"
+        },
+        {
+          "offset": 5119160,
+          "duration": 568330,
+          "text": "a"
+        },
+        {
+          "offset": 5829580,
+          "duration": 5965830,
+          "text": "wailful"
+        },
+        {
+          "offset": 11937500,
+          "duration": 3267080,
+          "text": "choir"
+        },
+        {
+          "offset": 15346660,
+          "duration": 994160,
+          "text": "the"
+        },
+        {
+          "offset": 16482910,
+          "duration": 3835410,
+          "text": "small"
+        },
+        {
+          "offset": 20460410,
+          "duration": 3125000,
+          "text": "gnats"
+        },
+        {
+          "offset": 23727080,
+          "duration": 2556660,
+          "text": "mourn"
+        },
+        {
+          "offset": 26426250,
+          "duration": 2556660,
+          "text": "Among"
+        },
+        {
+          "offset": 29125000,
+          "duration": 852080,
+          "text": "the"
+        },
+        {
+          "offset": 30119160,
+          "duration": 2698750,
+          "text": "river"
+        },
+        {
+          "offset": 32960410,
+          "duration": 5823750,
+          "text": "sallows"
+        },
+        {
+          "offset": 41056660,
+          "duration": 2556660,
+          "text": "borne"
+        },
+        {
+          "offset": 43755830,
+          "duration": 3977080,
+          "text": "aloft"
+        },
+        {
+          "offset": 47875000,
+          "duration": 852080,
+          "text": "Or"
+        },
+        {
+          "offset": 48869160,
+          "duration": 4261250,
+          "text": "sinking"
+        },
+        {
+          "offset": 53272910,
+          "duration": 1136250,
+          "text": "as"
+        },
+        {
+          "offset": 54551250,
+          "duration": 994160,
+          "text": "the"
+        },
+        {
+          "offset": 55687500,
+          "duration": 2982910,
+          "text": "light"
+        },
+        {
+          "offset": 58812500,
+          "duration": 2982910,
+          "text": "wind"
+        },
+        {
+          "offset": 61937500,
+          "duration": 2840830,
+          "text": "lives"
+        },
+        {
+          "offset": 64920410,
+          "duration": 1420410,
+          "text": "or"
+        },
+        {
+          "offset": 66482910,
+          "duration": 7102080,
+          "text": "dies"
+        }
+      ],
+      "trim_start_ms": 221,
+      "trimmed_duration_ms": 7211,
+      "start_ms": 74381,
+      "end_ms": 81592
+    },
+    {
+      "stanza": 3,
+      "first_line": 30,
+      "last_line": 30,
+      "rate_percent": -8,
+      "pitch_hz": 0,
+      "pause_after_ms": 300,
+      "display_text": "And full-grown lambs loud bleat from hilly bourn;",
+      "spoken_text": "And full-grown lambs loud bleat from hilly bourn;",
+      "word_boundaries": [
+        {
+          "offset": 1000000,
+          "duration": 2173750,
+          "text": "And"
+        },
+        {
+          "offset": 3309580,
+          "duration": 5434580,
+          "text": "full-grown"
+        },
+        {
+          "offset": 8880410,
+          "duration": 3532500,
+          "text": "lambs"
+        },
+        {
+          "offset": 12548750,
+          "duration": 2989160,
+          "text": "loud"
+        },
+        {
+          "offset": 15673750,
+          "duration": 3125000,
+          "text": "bleat"
+        },
+        {
+          "offset": 18934580,
+          "duration": 1630410,
+          "text": "from"
+        },
+        {
+          "offset": 20701250,
+          "duration": 2717500,
+          "text": "hilly"
+        },
+        {
+          "offset": 23554160,
+          "duration": 5570830,
+          "text": "bourn"
+        }
+      ],
+      "trim_start_ms": 220,
+      "trimmed_duration_ms": 2746,
+      "start_ms": 81952,
+      "end_ms": 84699
+    },
+    {
+      "stanza": 3,
+      "first_line": 31,
+      "last_line": 33,
+      "rate_percent": -14,
+      "pitch_hz": -2,
+      "pause_after_ms": 1250,
+      "display_text": "Hedge-crickets sing; and now with treble soft\nThe red-breast whistles from a garden-croft;\nAnd gathering swallows twitter in the skies.",
+      "spoken_text": "Hedge-crickets sing; and now with treble soft The red-breast whistles from a garden-croft; And gathering swallows twitter in the skies.",
+      "word_boundaries": [
+        {
+          "offset": 1000000,
+          "duration": 7848750,
+          "text": "Hedge-crickets"
+        },
+        {
+          "offset": 8994160,
+          "duration": 2761660,
+          "text": "sing"
+        },
+        {
+          "offset": 14517500,
+          "duration": 1453330,
+          "text": "and"
+        },
+        {
+          "offset": 16116250,
+          "duration": 2325410,
+          "text": "now"
+        },
+        {
+          "offset": 18587080,
+          "duration": 1744160,
+          "text": "with"
+        },
+        {
+          "offset": 20476660,
+          "duration": 3779160,
+          "text": "treble"
+        },
+        {
+          "offset": 24401250,
+          "duration": 3342910,
+          "text": "soft"
+        },
+        {
+          "offset": 27889580,
+          "duration": 1017500,
+          "text": "The"
+        },
+        {
+          "offset": 29052500,
+          "duration": 5959160,
+          "text": "red-breast"
+        },
+        {
+          "offset": 35157080,
+          "duration": 4651250,
+          "text": "whistles"
+        },
+        {
+          "offset": 39953330,
+          "duration": 1598750,
+          "text": "from"
+        },
+        {
+          "offset": 41697500,
+          "duration": 726660,
+          "text": "a"
+        },
+        {
+          "offset": 42569580,
+          "duration": 9157080,
+          "text": "garden-croft"
+        },
+        {
+          "offset": 54488330,
+          "duration": 1017500,
+          "text": "And"
+        },
+        {
+          "offset": 55651250,
+          "duration": 5377910,
+          "text": "gathering"
+        },
+        {
+          "offset": 61174580,
+          "duration": 4941660,
+          "text": "swallows"
+        },
+        {
+          "offset": 66261660,
+          "duration": 3924580,
+          "text": "twitter"
+        },
+        {
+          "offset": 70331250,
+          "duration": 872080,
+          "text": "in"
+        },
+        {
+          "offset": 71348750,
+          "duration": 872080,
+          "text": "the"
+        },
+        {
+          "offset": 72366250,
+          "duration": 7558330,
+          "text": "skies"
+        }
+      ],
+      "trim_start_ms": 233,
+      "trimmed_duration_ms": 7828,
+      "start_ms": 84999,
+      "end_ms": 92826
+    }
+  ]
+}
